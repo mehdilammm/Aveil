@@ -4,7 +4,7 @@
   "description": "Runs the agent purchase test in headless Chromium. Separate Vercel project: its only secret is BROWSER_RUNNER_SECRET.",
   "scripts": { "build": "node build.mjs" },
   "dependencies": {
-    "@sparticuz/chromium": "153.0.0",
+    "@sparticuz/chromium": "158.0.0",
     "puppeteer-core": "25.16.0",
     "undici": "7.30.1"
   },
